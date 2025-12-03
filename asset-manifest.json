@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/todo_react/static/css/main.90400994.css",
+    "main.js": "/todo_react/static/js/main.9bc4bade.js",
+    "index.html": "/todo_react/index.html",
+    "main.90400994.css.map": "/todo_react/static/css/main.90400994.css.map",
+    "main.9bc4bade.js.map": "/todo_react/static/js/main.9bc4bade.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.90400994.css",
+    "static/js/main.9bc4bade.js"
+  ]
+}
